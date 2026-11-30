@@ -1,0 +1,81 @@
+interview questions practice: 
+
+Question 1: What's the difference between method overloading and method overriding in Python? 
+Explain with a small example: 
+
+Method overriding:, overloading happens when a child class provieds its own implementation
+of a method already defined in the parent class
+
+-> 
+class Parent:
+    def show(self):
+        print("parent class")
+
+class Child(Parent):
+    def show(self):
+        print("child class")
+
+obj = Child()
+obj = show()
+
+The child class overrides the parent's show() method.
+
+
+
+* Method overloading: means using the same method name with different parameters
+
+class Calculator:
+    def add(self, a, b=0, c=0)
+        return a + b + c
+
+obj = Calculator()
+
+print(obj.add(10, 20))
+print(obj.add(10, 20, 30))
+
+
+
+=======================================================================
+
+One important interview point:
+Python does not support traditional method overloading based only on different parameter signatures. 
+If you define the same method multiple times in a class, 
+the latest definition replaces the earlier one.
+
+
+Remember for interviews
+- Overriding: Child class redefines a parent class method.
+- Overloading: Same method name with different parameter combinations. 
+Python achieves similar behaviour using default arguments, *args, or other techniques.
+=======================================================================================================
+
+# Class method — @classmethod
+- Works with class-level data.
+- Takes cls as its first parameter.
+- Can access and modify class variables.
+
+# Static method — @staticmethod
+- Doesn't take self or cls automatically.
+- Doesn't directly access instance or class data.
+- Useful for utility/helper operations.
+
+Interview question: 
+class Demo:
+    value = 10
+
+    @classmethod
+    def show(cls):
+        print(cls.value)
+
+    @staticmethod
+    def display():
+        print(Demo.value)
+
+Demo.value = 50
+
+Demo.show()   #output 50       @classmethod accesses the class variable through cls.value
+Demo.display()    #  ouput 50  @staticmethod accesses it through Demo.value
+
+
+-----------------------------------------------------------------------------------------------------------
+
