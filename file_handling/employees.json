@@ -1,1 +1,14 @@
-[{"name": "Rahul", "salary": 50000}, {"name": "Ravi", "salary": 30000}, {"name": "Ram", "salary": 45000}]
+[
+    {
+        "name": "Rahul",
+        "salary": 40000
+    },
+    {
+        "name": "Ravi",
+        "salary": 39000
+    },
+    {
+        "name": "Om",
+        "salary": 55000
+    }
+]
