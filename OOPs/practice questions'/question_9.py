@@ -67,8 +67,23 @@ class ShoppingCart:
         self.__items.append([product, quantity])
         print(f"Added {quantity} X {product.name} to cart")
             
-            
-        
+        # """    
+        # Add Laptop × 2
+        # Product not found, so create a new entry.
+
+        # [laptop, 2]
+        # Add Laptop × 2 again
+
+        # Product found, so update its quantity.
+        # [laptop, 4]
+
+        # Add Laptop × 1
+
+        # Product found again.
+        # [laptop, 5]
+        # Final cart
+        # Laptop —        
+        #         """
         
     def display_cart(self):
         if not self.__items:
@@ -96,3 +111,13 @@ cart.add_product(laptop, 1)
 cart.display_cart()
 
     
+
+
+
+# Requirement in English	                 Condition
+# Amount must be positive	                   amount > 0
+# Stock must be sufficient	                   stock >= quantity
+# Balance must not fall below minimum	        balance - amount >= minimum_balance
+# Product already exists	                      item[0] == product
+# List is empty	                                  if not items
+# User is eligible	                                age >= 18
