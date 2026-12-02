@@ -35,6 +35,11 @@ try:
     raise InsufficientBalanceError("Low balance")
 except Exception as e:
     print(e)
-    
+
 # Important concept: A parent exception handler can catch exceptions raised by its child exception classes.
 
+# For example:
+# - Exception → Parent
+# - ValueError → Child
+# - ZeroDivisionError → Child
+# - InsufficientBalanceError → Your custom child
