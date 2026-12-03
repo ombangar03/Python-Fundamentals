@@ -25,7 +25,7 @@ def start_decorator(func):
     def wrapper(*args, **kwargs):
         print("Starting")
         func(*args, **kwargs)
-        print("finished")
+        print("Finished")
     
     return wrapper
 
