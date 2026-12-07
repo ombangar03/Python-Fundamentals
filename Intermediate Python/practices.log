@@ -1,0 +1,12 @@
+2026-12-07 10:18:56,025 - ERROR - Calculation failed
+Traceback (most recent call last):
+  File "d:\Windows C\PyCharm\Python_Basic\Master Basic\Intermediate Python\logging in python\question_3.py", line 25, in <module>
+    result = 10 / 0
+             ~~~^~~
+ZeroDivisionError: division by zero
+2026-12-07 10:33:22,322 - ERROR - Unable to convert value
+Traceback (most recent call last):
+  File "d:\Windows C\PyCharm\Python_Basic\Master Basic\Intermediate Python\logging in python\question_4.py", line 27, in <module>
+    number = int("abc")
+             ^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'abc'

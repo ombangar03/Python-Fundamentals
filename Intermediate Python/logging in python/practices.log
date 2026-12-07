@@ -1,0 +1,20 @@
+2026-12-07 10:03:49,376 - INFO - Applicatoin started
+2026-12-07 10:03:49,378 - WARNING - Invalid input
+2026-12-07 10:03:49,378 - ERROR - Database connection failed.
+2026-12-07 10:05:49,817 - INFO - Employee service started
+2026-12-07 10:05:49,817 - WARNING - Employee record missing
+2026-12-07 10:05:49,817 - ERROR - Failed to fetch employee
+2026-12-07 10:18:46,487 - ERROR - Calculation failed
+Traceback (most recent call last):
+  File "d:\Windows C\PyCharm\Python_Basic\Master Basic\Intermediate Python\logging in python\question_3.py", line 25, in <module>
+    result = 10 / 0
+             ~~~^~~
+ZeroDivisionError: division by zero
+2026-12-07 11:14:00,962 - ERROR - Salary calculation failed
+Traceback (most recent call last):
+  File "d:\Windows C\PyCharm\Python_Basic\Master Basic\Intermediate Python\logging in python\question_5.py", line 30, in <module>
+    result = calculate_salary(-10000)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Windows C\PyCharm\Python_Basic\Master Basic\Intermediate Python\logging in python\question_5.py", line 21, in calculate_salary
+    raise ValueError("Salary cannot be negative")
+ValueError: Salary cannot be negative
