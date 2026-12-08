@@ -20,7 +20,7 @@ def first_non_repeating(text: str) -> str | None:
             # break
     return None
 print(first_non_repeating(text))
-# print(first_non_repeating("swiss"))  # w
-# print(first_non_repeating("aabb"))   # None
-# print(first_non_repeating("aabbc"))  # c
-# print(first_non_repeating("")) 
+print(first_non_repeating("swiss"))  # w
+print(first_non_repeating("aabb"))   # None
+print(first_non_repeating("aabbc"))  # c
+print(first_non_repeating("")) 
