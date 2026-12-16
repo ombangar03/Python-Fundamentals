@@ -1,0 +1,10 @@
+
+Constant	HTTP Code	Purpose
+HTTP_200_OK	200	Successful request
+HTTP_201_CREATED	201	Resource created
+HTTP_204_NO_CONTENT	204	Successful operation, no response body
+HTTP_400_BAD_REQUEST	400	Invalid request
+HTTP_401_UNAUTHORIZED	401	Authentication required
+HTTP_403_FORBIDDEN	403	Access denied
+HTTP_404_NOT_FOUND	404	Resource not found
+HTTP_422_UNPROCESSABLE_ENTITY	422	Request validation failed
